@@ -1,2 +1,2 @@
 # gate_2027_prep
-data for gate preparation 
+This is my PUBLIC GATE + Date Science Prep log
